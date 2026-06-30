@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chennai Hardware Hub | Tools, Paints & Electrical Supplies in T.Nagar</title>
+    <meta name="description" content="Chennai Hardware Hub: Your trusted local hardware store in T.Nagar, Chennai. Get quality tools, paints, electrical fittings & plumbing supplies at fair prices. Open 8AM-8PM. Free delivery within 5km.">
+    <meta name="keywords" content="hardware store Chennai, T Nagar hardware shop, buy tools online Chennai, electrical supplies Chennai, paint shop T Nagar, plumbing hardware Chennai">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0066cc; /* Chennai-blue trust color */
+            --secondary: #f8f9fa;
+            --accent: #ff9900; /* Safety-vest orange for CTAs */
+            --text: #333;
+            --border: #eee;
+            --radius: 8px;
+            --shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { font-family: 'Inter', sans-serif; line-height:1.6; color:var(--text); background:#fff; }
+        a { text-decoration:none; color:inherit; }
+        ul { list-style:none; }
+        img { max-width:100%; height:auto; display:block; }
+        header, nav, main, footer, section { padding:1.5rem; }
+        header {
+            background:var(--primary);
+            color:#fff;
+            text-align:center;
+            box-shadow:var(--shadow);
+        }
+        .logo { font-size:1.8rem; font-weight:600; margin-bottom:0.5rem; }
+        .tagline { font-size:1rem; opacity:0.9; }
+        nav {
+            background:var(--secondary);
+            border-top:1px solid var(--border);
+            border-bottom:1px solid var(--border);
+        }
+        .nav-links {
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:1.5rem;
+        }
+        .nav-links a {
+            padding:0.5rem 1rem;
+            border-radius:var(--radius);
+            transition:background 0.2s;
+        }
+        .nav-links a:hover { background:var(--primary); color:#fff; }
+        .hero {
+            background:url('https://images.unsplash.com/photo-1581091916279-8303521d2a7f?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+            color:#fff;
+            text-align:center;
+            padding:4rem 1.5rem;
+            position:relative;
+        }
+        .hero::after {
+            content:'';
+            position:absolute;
+            inset:0;
+            background:rgba(0,0,0,0.4);
+        }
+        .hero-content { position:relative; z-index:1; }
+        .hero h1 { font-size:2.2rem; margin-bottom:1rem; }
+        .hero p { font-size:1.2rem; margin-bottom:1.5rem; opacity:0.95; }
+        .cta-btn {
+            display:inline-block;
+            background:var(--accent);
+            color:#fff;
+            padding:0.8rem 1.5rem;
+            border-radius:var(--radius);
+            font-weight:500;
+            transition:transform 0.2s, background 0.2s;
+        }
+        .cta-btn:hover { transform:scale(1.05); background:#e68a00; }
+        .features, .products, .about, .contact {
+            max-width:1200px;
+            margin:0 auto;
+        }
+        h2 {
+            text-align:center;
+            margin-bottom:2rem;
+            color:var(--primary);
+            font-size:1.8rem;
+        }
+        .features-grid, .products-grid {
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+            gap:1.5rem;
+        }
+        .feature-card, .product-card {
+            background:var(--secondary);
+            border-radius:var(--radius);
+            padding:1.5rem;
+            text-align:center;
+            box-shadow:var(--shadow);
+            transition:transform 0.2s;
+        }
+        .feature-card:hover, .product-card:hover { transform:translateY(-5px); }
+        .feature-icon, .product-icon {
+            font-size:2.5rem;
+            margin-bottom:1rem;
+            color:var(--primary);
+        }
+        .product-price {
+            font-weight:600;
+            color:var(--accent);
+            margin:1rem 0;
+        }
+        .about-content {
+            display:flex;
+            flex-wrap:wrap;
+            gap:2rem;
+            align-items:center;
+        }
+        .about-text { flex:1 1 300px; }
+        .about-img { flex:1 1 300px; }
+        .about-img img { border-radius:var(--radius); }
+        .contact-info {
+            display:grid;
+            gap:1rem;
+            margin-top:1.5rem;
+        }
+        .contact-item {
+            display:flex;
+            align-items:flex-start;
+            gap:0.8rem;
+        }
+        .contact-item ion-icon {
+            font-size:1.5rem;
+            color:var(--primary);
+            margin-top:0.2rem;
+        }
+        footer {
+            background:var(--primary);
+            color:#fff;
+            text-align:center;
+            font-size:0.9rem;
+        }
+        @media (max-width:768px) {
+            .hero h1 { font-size:1.8rem; }
+            .nav-links { justify-content:center; }
+            .about-content { flex-direction:column; text-align:center; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">Chennai Hardware Hub</div>
+        <div class="tagline">Serving T.Nagar, Anna Nagar & Adyar since 2010</div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Quality Hardware Solutions for Chennai Homes & Workshops</h1>
+            <p>Find everything from power tools to plumbing fixtures – trusted by contractors & DIY enthusiasts across the city.</p>
+            <a href="#products" class="cta-btn">Shop Our Collection</a>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features" id="features">
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🚚</div>
+                <h3>Free Local Delivery</h3>
+                <p>Within 5km radius (T.Nagar, Anna Nagar, Adyar) – no minimum order.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🔧</div>
+                <h3>Trade Discounts</h3>
+                <p>Special pricing for contractors, electricians & plumbers – ask in-store.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⏰</div>
+                <h3>Open Late</h3>
+                <p>Mon-Sat: 8AM-8PM | Sun: 9AM-6PM – we’re here when you need us.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="products">
+        <h2>Featured Categories</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-icon">⚡</div>
+                <h3>Electrical Supplies</h3>
+                <p>Wires, switches, MCBs, lighting – ISI certified brands.</p>
+                <div class="product-price">Starting at ₹45</div>
+                <a href="#" class="cta-btn">View Range</a>
+            </div>
+            <div class="product-card">
+                <div class="product-icon">🎨</div>
+                <h3>Paints & Primers</h3>
+                <p>Asian Paints, Berger, Nippon – interior/exterior finishes.</p>
+                <div class="product-price">Starting at ₹180/L</div>
+                <a href="#" class="cta-btn">View Range</a>
+            </div>
+            <div class="product-card">
+                <div class="product-icon">🔩</div>
+                <h3>Fasteners & Fittings</h3>
+                <p>Nuts, bolts, anchors – SS304, brass, nylon options.</p>
+                <div class="product-price">Starting at ₹5/pc</div>
+                <a href="#" class="cta-btn">View Range</a>
+            </div>
+            <div class="product-card">
+                <div class="product-icon">💧</div>
+                <h3>Plumbing Essentials</h3>
+                <p>Pipes, valves, faucets – for bathrooms & kitchens.</p>
+                <div class="product-price">Starting at ₹35</div>
+                <a href="#" class="cta-btn">View Range</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>About Chennai Hardware Hub</h2>
+                <p>For over a decade, we’ve been Chennai’s go-to source for reliable hardware solutions. Located in the heart of T.Nagar, we combine big-city inventory with neighborhood service – knowing that the right tool at the right time makes all the difference.</p>
+                <p>We stock only ISI/BIS-certified products from trusted brands, ensuring safety and durability for every project – whether you’re renovating a home in Adyar or wiring a factory in Guindy.</p>
+            </div>
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1581091916279-8303521d2a7f?auto=format&fit=crop&w=800&q=80" alt="Chennai Hardware Hub store interior showing organized shelves of tools and supplies">
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2>Visit or Contact Us</h2>
+        <div class="contact-info">
+            <div class="contact-item">
+                <ion-icon name="location-outline"></ion-icon>
+                <div>
+                    <strong>Our Store:</strong><br>
+                    45, Pantheon Road, Egmore, Chennai - 600008<br>
+                    (Near Govt. Museum, Opp. Raja Annamalai Mandram)
+                </div>
+            </div>
+            <div class="contact-item">
+                <ion-icon name="call-outline"></ion-icon>
+                <div>
+                    <strong>Phone:</strong> +91 44 2819 1234<br>
+                    <strong>WhatsApp:</strong> +91 98765 43210
+                </div>
+            </div>
+            <div class="contact-item">
+                <ion-icon name="time-outline"></ion-icon>
+                <div>
+                    <strong>Hours:</strong><br>
+                    Mon-Sat: 8:00 AM - 8:00 PM<br>
+                    Sun: 9:00 AM - 6:00 PM
+                </div>
+            </div>
+            <div class="contact-item">
+                <ion-icon name="mail-outline"></ion-icon>
+                <div>
+                    <strong>Email:</strong> info@chennaihardwarehub.in<br>
+                    <strong>Follow Us:</strong> @ChennaiHardwareHub (Facebook/Instagram)
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; <span id="year"></span> Chennai Hardware Hub. All rights reserved. | <a href="#" style="color:#ff9900; text-decoration:underline;">Privacy Policy</a></p>
+    </footer>
+
+    <!-- Optional: Add Ionicons for icons (lightweight CDN) -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script>
+        // Auto-update year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
